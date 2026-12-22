@@ -7,14 +7,23 @@
     "pageTitle": "艾思力 · 科技产业深度观察",
     "description": "艾思力的个人网站：科技与产业深度分析文章、课程与旅拍视频作品集。关注 AI 算力、华为产业链、国产芯片与宏观经济。",
     "author": "艾思力",
-    "ogDescription": "用大白话讲硬核科技，用镜头记录山川湖海。一个长期追踪 AI 算力、华为产业链、国产芯片的创作者。",
+    "ogDescription": "用大白话讲硬核科技，用镜头记录山川湖海。一个长期追踪 AI 算力、产业链、国产芯片的创作者。",
     "footerText": "© 2026 艾思力 · 用大白话讲硬核科技，用镜头记录山川湖海",
     "footerTag": "TECH · TRAVEL · TRUTH",
     "footerBottom": "Built with care · 坚持事实核查优先",
     "socialLinks": [
-      { "label": "今日头条", "url": "#" },
-      { "label": "哔哩哔哩", "url": "#" },
-      { "label": "邮箱", "url": "#" }
+      {
+        "label": "今日头条",
+        "url": "#"
+      },
+      {
+        "label": "哔哩哔哩",
+        "url": "#"
+      },
+      {
+        "label": "邮箱",
+        "url": "#"
+      }
     ]
   },
   "hero": {
@@ -22,13 +31,31 @@
     "titlePrefix": "你好，我是",
     "titleHighlight": "艾思力",
     "subtitle": "用通俗的语言，拆解 AI 算力、华为产业链与国产芯片的硬核世界。这里收录我的深度文章、课程、数码开箱与旅拍视频。",
-    "primaryBtn": { "text": "浏览我的项目", "href": "#projects" },
-    "ghostBtn": { "text": "观看旅拍视频", "href": "#videos" },
+    "primaryBtn": {
+      "text": "浏览我的项目",
+      "href": "#projects"
+    },
+    "ghostBtn": {
+      "text": "观看旅拍视频",
+      "href": "#videos"
+    },
     "stats": [
-      { "num": "50+", "label": "深度文章" },
-      { "num": "20+", "label": "开箱测评" },
-      { "num": "3", "label": "系列课程" },
-      { "num": "20+", "label": "旅拍视频" }
+      {
+        "num": "50+",
+        "label": "深度文章"
+      },
+      {
+        "num": "20+",
+        "label": "开箱测评"
+      },
+      {
+        "num": "3",
+        "label": "系列课程"
+      },
+      {
+        "num": "20+",
+        "label": "旅拍视频"
+      }
     ]
   },
   "projects": {
@@ -38,12 +65,66 @@
     "moreText": "查看全部文章 →",
     "moreHref": "projects/index.html",
     "items": [
-      { "cover": "cover-1", "image": "", "emoji": "🌏", "category": "宏观对比", "title": "中美日经济实力深度对比", "link": "#", "text": "从 GDP、制造业到科技投入，四国经济格局的一次全景扫描。", "meta": "2026-08 · 深度长文" },
-      { "cover": "cover-2", "image": "", "emoji": "⚡", "category": "AI 算力", "title": "AI 算力军备竞赛：谁在领跑？", "link": "#", "text": "算力即国力，拆解全球算力版图与中国的追赶路径。", "meta": "2026-07 · 深度长文" },
-      { "cover": "cover-3", "image": "", "emoji": "🏭", "category": "华为产业链", "title": "华为产业链全景拆解", "link": "#", "text": "从芯片到鸿蒙，一家公司如何带动一整条产业链的国产化。", "meta": "2026-06 · 深度长文" },
-      { "cover": "cover-4", "image": "", "emoji": "🔬", "category": "国产芯片", "title": "国产芯片突围之路", "link": "#", "text": "设计、制造、设备、材料，四道关卡逐个拆解。", "meta": "2026-05 · 深度长文" },
-      { "cover": "cover-5", "image": "", "emoji": "🏗️", "category": "数据中心", "title": "全球数据中心格局分析", "link": "#", "text": "东数西算背后，数据中心正在成为新的关键基础设施。", "meta": "2026-04 · 深度长文" },
-      { "cover": "cover-6", "image": "", "emoji": "🔋", "category": "能源科技", "title": "大模型时代的能源挑战", "link": "#", "text": "AI 越强大越耗电，算力与电力的赛跑刚刚开始。", "meta": "2026-03 · 深度长文" }
+      {
+        "cover": "cover-1",
+        "image": "",
+        "emoji": "🌏",
+        "category": "宏观对比",
+        "title": "中美日经济实力深度对比",
+        "link": "#",
+        "text": "从 GDP、制造业到科技投入，四国经济格局的一次全景扫描。",
+        "meta": "2026-08 · 深度长文"
+      },
+      {
+        "cover": "cover-2",
+        "image": "",
+        "emoji": "⚡",
+        "category": "AI 算力",
+        "title": "AI 算力军备竞赛：谁在领跑？",
+        "link": "#",
+        "text": "算力即国力，拆解全球算力版图与中国的追赶路径。",
+        "meta": "2026-07 · 深度长文"
+      },
+      {
+        "cover": "cover-3",
+        "image": "",
+        "emoji": "🏭",
+        "category": "华为产业链",
+        "title": "华为产业链全景拆解",
+        "link": "#",
+        "text": "从芯片到鸿蒙，一家公司如何带动一整条产业链的国产化。",
+        "meta": "2026-06 · 深度长文"
+      },
+      {
+        "cover": "cover-4",
+        "image": "",
+        "emoji": "🔬",
+        "category": "国产芯片",
+        "title": "国产芯片突围之路",
+        "link": "#",
+        "text": "设计、制造、设备、材料，四道关卡逐个拆解。",
+        "meta": "2026-05 · 深度长文"
+      },
+      {
+        "cover": "cover-5",
+        "image": "",
+        "emoji": "🏗️",
+        "category": "数据中心",
+        "title": "全球数据中心格局分析",
+        "link": "#",
+        "text": "东数西算背后，数据中心正在成为新的关键基础设施。",
+        "meta": "2026-04 · 深度长文"
+      },
+      {
+        "cover": "cover-6",
+        "image": "",
+        "emoji": "🔋",
+        "category": "能源科技",
+        "title": "大模型时代的能源挑战",
+        "link": "#",
+        "text": "AI 越强大越耗电，算力与电力的赛跑刚刚开始。",
+        "meta": "2026-03 · 深度长文"
+      }
     ]
   },
   "courses": {
@@ -51,9 +132,30 @@
     "title": "课程",
     "desc": "把多年行业观察提炼成方法论，系统化地讲给你听。",
     "items": [
-      { "icon": "📖", "title": "科技产业分析入门", "text": "零基础学会用框架看产业：产业链拆解、景气度判断、信息源管理。", "status": "即将上线", "statusClass": "soon", "link": "#" },
-      { "icon": "🧠", "title": "看懂 AI 芯片：从架构到生态", "text": "GPU / NPU / 存算一体，算力芯片的技术脉络与商业格局一网打尽。", "status": "录制中", "statusClass": "recording", "link": "#" },
-      { "icon": "✍️", "title": "财经写作实战课", "text": "从选题、取证到成稿，手把手带你写出有传播力的深度内容。", "status": "规划中", "statusClass": "planning", "link": "#" }
+      {
+        "icon": "📖",
+        "title": "科技产业分析入门",
+        "text": "零基础学会用框架看产业：产业链拆解、景气度判断、信息源管理。",
+        "status": "即将上线",
+        "statusClass": "soon",
+        "link": "#"
+      },
+      {
+        "icon": "🧠",
+        "title": "看懂 AI 芯片：从架构到生态",
+        "text": "GPU / NPU / 存算一体，算力芯片的技术脉络与商业格局一网打尽。",
+        "status": "录制中",
+        "statusClass": "recording",
+        "link": "#"
+      },
+      {
+        "icon": "✍️",
+        "title": "财经写作实战课",
+        "text": "从选题、取证到成稿，手把手带你写出有传播力的深度内容。",
+        "status": "规划中",
+        "statusClass": "planning",
+        "link": "#"
+      }
     ]
   },
   "videos": {
@@ -63,16 +165,56 @@
     "moreText": "查看全部视频 →",
     "moreHref": "videos/index.html",
     "items": [
-      { "key": "video-1", "cover": "cover-v1", "image": "", "title": "318 川藏 · 自驾之旅", "meta": "21 天 · 4200 公里", "tag": "EP.01" },
-      { "key": "video-2", "cover": "cover-v2", "image": "", "title": "川西秋色 · 稻城亚丁", "meta": "航拍 · 4K", "tag": "EP.02" },
-      { "key": "video-3", "cover": "cover-v3", "image": "", "title": "海边日出 · 福建平潭", "meta": "延时摄影", "tag": "EP.03" },
-      { "key": "video-4", "cover": "cover-v4", "image": "", "title": "城市夜景 · 重庆洪崖洞", "meta": "人文漫步", "tag": "EP.04" }
+      {
+        "key": "video-1",
+        "cover": "cover-v1",
+        "image": "",
+        "title": "318 川藏 · 自驾之旅",
+        "meta": "21 天 · 4200 公里",
+        "tag": "EP.01"
+      },
+      {
+        "key": "video-2",
+        "cover": "cover-v2",
+        "image": "",
+        "title": "川西秋色 · 稻城亚丁",
+        "meta": "航拍 · 4K",
+        "tag": "EP.02"
+      },
+      {
+        "key": "video-3",
+        "cover": "cover-v3",
+        "image": "",
+        "title": "海边日出 · 福建平潭",
+        "meta": "延时摄影",
+        "tag": "EP.03"
+      },
+      {
+        "key": "video-4",
+        "cover": "cover-v4",
+        "image": "",
+        "title": "城市夜景 · 重庆洪崖洞",
+        "meta": "人文漫步",
+        "tag": "EP.04"
+      }
     ],
     "sources": {
-      "video-1": { "src": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4", "type": "video" },
-      "video-2": { "src": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ElephantsDream.mp4", "type": "video" },
-      "video-3": { "src": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerBlazes.mp4", "type": "video" },
-      "video-4": { "src": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerEscapes.mp4", "type": "video" }
+      "video-1": {
+        "src": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4",
+        "type": "video"
+      },
+      "video-2": {
+        "src": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ElephantsDream.mp4",
+        "type": "video"
+      },
+      "video-3": {
+        "src": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerBlazes.mp4",
+        "type": "video"
+      },
+      "video-4": {
+        "src": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerEscapes.mp4",
+        "type": "video"
+      }
     }
   },
   "unboxing": {
@@ -82,12 +224,66 @@
     "moreText": "查看全部开箱 →",
     "moreHref": "unboxing/index.html",
     "items": [
-      { "cover": "cover-1", "image": "", "emoji": "📱", "category": "旗舰手机", "title": "华为 Mate 系列旗舰开箱", "link": "#", "text": "影像、通信、卫星功能逐项实测，聊聊国产旗舰的真实体验。", "meta": "2026-08 · 开箱视频" },
-      { "cover": "cover-2", "image": "", "emoji": "💻", "category": "笔记本电脑", "title": "国产轻薄本生产力实测", "link": "#", "text": "屏幕、续航、键盘手感全维度体验，看看办公写稿够不够用。", "meta": "2026-07 · 开箱视频" },
-      { "cover": "cover-3", "image": "", "emoji": "🎧", "category": "音频设备", "title": "真无线降噪耳机横评", "link": "#", "text": "三款热门耳机音质与降噪对比，帮你选出最值的那款。", "meta": "2026-06 · 开箱视频" },
-      { "cover": "cover-4", "image": "", "emoji": "⌚", "category": "可穿戴", "title": "智能手表健康监测实测", "link": "#", "text": "心率、睡眠、运动识别准不准？戴着测一周告诉你答案。", "meta": "2026-05 · 开箱视频" },
-      { "cover": "cover-5", "image": "", "emoji": "🖥️", "category": "桌面设备", "title": "迷你主机性能大挑战", "link": "#", "text": "巴掌大的机身能跑什么？剪辑、AI 出图实测见分晓。", "meta": "2026-04 · 开箱视频" },
-      { "cover": "cover-6", "image": "", "emoji": "📷", "category": "影像设备", "title": "运动相机旅拍实战", "link": "#", "text": "带着它进山入海，看看旅拍画面稳不稳、色彩好不好看。", "meta": "2026-03 · 开箱视频" }
+      {
+        "cover": "cover-1",
+        "image": "",
+        "emoji": "📱",
+        "category": "旗舰手机",
+        "title": "华为 Mate 系列旗舰开箱",
+        "link": "#",
+        "text": "影像、通信、卫星功能逐项实测，聊聊国产旗舰的真实体验。",
+        "meta": "2026-08 · 开箱视频"
+      },
+      {
+        "cover": "cover-2",
+        "image": "",
+        "emoji": "💻",
+        "category": "笔记本电脑",
+        "title": "国产轻薄本生产力实测",
+        "link": "#",
+        "text": "屏幕、续航、键盘手感全维度体验，看看办公写稿够不够用。",
+        "meta": "2026-07 · 开箱视频"
+      },
+      {
+        "cover": "cover-3",
+        "image": "",
+        "emoji": "🎧",
+        "category": "音频设备",
+        "title": "真无线降噪耳机横评",
+        "link": "#",
+        "text": "三款热门耳机音质与降噪对比，帮你选出最值的那款。",
+        "meta": "2026-06 · 开箱视频"
+      },
+      {
+        "cover": "cover-4",
+        "image": "",
+        "emoji": "⌚",
+        "category": "可穿戴",
+        "title": "智能手表健康监测实测",
+        "link": "#",
+        "text": "心率、睡眠、运动识别准不准？戴着测一周告诉你答案。",
+        "meta": "2026-05 · 开箱视频"
+      },
+      {
+        "cover": "cover-5",
+        "image": "",
+        "emoji": "🖥️",
+        "category": "桌面设备",
+        "title": "迷你主机性能大挑战",
+        "link": "#",
+        "text": "巴掌大的机身能跑什么？剪辑、AI 出图实测见分晓。",
+        "meta": "2026-04 · 开箱视频"
+      },
+      {
+        "cover": "cover-6",
+        "image": "",
+        "emoji": "📷",
+        "category": "影像设备",
+        "title": "运动相机旅拍实战",
+        "link": "#",
+        "text": "带着它进山入海，看看旅拍画面稳不稳、色彩好不好看。",
+        "meta": "2026-03 · 开箱视频"
+      }
     ]
   },
   "about": {
@@ -104,26 +300,83 @@
       "这个网站，就是我的互联网客厅。欢迎常来坐坐。"
     ],
     "stats": [
-      { "num": "50+", "label": "深度文章" },
-      { "num": "20+", "label": "开箱测评" },
-      { "num": "3", "label": "系列课程" },
-      { "num": "20+", "label": "旅拍视频" }
+      {
+        "num": "50+",
+        "label": "深度文章"
+      },
+      {
+        "num": "20+",
+        "label": "开箱测评"
+      },
+      {
+        "num": "3",
+        "label": "系列课程"
+      },
+      {
+        "num": "20+",
+        "label": "旅拍视频"
+      }
     ],
     "timeline": [
-      { "year": "2023", "title": "开始写作", "text": "在头条发出第一篇深度长文，从宏观经济写到科技产业，确立了「用大白话讲硬核」的风格。" },
-      { "year": "2024", "title": "聚焦赛道", "text": "锁定 AI 算力、华为产业链、国产芯片三条主线，建立起稳定的选题框架与信源体系。" },
-      { "year": "2025", "title": "内容延伸", "text": "新增数码开箱与旅拍视频栏目，把「讲清楚」从文字扩展到实测与影像。" },
-      { "year": "2026", "title": "独立站上线", "text": "aceskills.cn 正式发布，课程与系列内容进入筹备期。" }
+      {
+        "year": "2023",
+        "title": "开始写作",
+        "text": "在头条发出第一篇深度长文，从宏观经济写到科技产业，确立了「用大白话讲硬核」的风格。"
+      },
+      {
+        "year": "2024",
+        "title": "聚焦赛道",
+        "text": "锁定 AI 算力、华为产业链、国产芯片三条主线，建立起稳定的选题框架与信源体系。"
+      },
+      {
+        "year": "2025",
+        "title": "内容延伸",
+        "text": "新增数码开箱与旅拍视频栏目，把「讲清楚」从文字扩展到实测与影像。"
+      },
+      {
+        "year": "2026",
+        "title": "独立站上线",
+        "text": "aceskills.cn 正式发布，课程与系列内容进入筹备期。"
+      }
     ],
     "values": [
-      { "icon": "💬", "title": "硬核内容，大白话讲", "text": "再复杂的技术与产业逻辑，也要拆成人人能懂的语言。写清楚是本事，更是责任。" },
-      { "icon": "🔍", "title": "事实核查优先", "text": "每一个关键判断都找得到出处。宁可慢一点，也不传播没核实的信息。" },
-      { "icon": "🧭", "title": "在路上，在现场", "text": "写作之外坚持旅行与拍摄，保持对真实世界的好奇心，把见闻变成内容的养分。" }
+      {
+        "icon": "💬",
+        "title": "硬核内容，大白话讲",
+        "text": "再复杂的技术与产业逻辑，也要拆成人人能懂的语言。写清楚是本事，更是责任。"
+      },
+      {
+        "icon": "🔍",
+        "title": "事实核查优先",
+        "text": "每一个关键判断都找得到出处。宁可慢一点，也不传播没核实的信息。"
+      },
+      {
+        "icon": "🧭",
+        "title": "在路上，在现场",
+        "text": "写作之外坚持旅行与拍摄，保持对真实世界的好奇心，把见闻变成内容的养分。"
+      }
     ],
-    "hobbies": ["旅行摄影", "自驾", "数码开箱", "纪录片", "咖啡"],
+    "hobbies": [
+      "旅行摄影",
+      "自驾",
+      "数码开箱",
+      "纪录片",
+      "咖啡"
+    ],
     "ctaTitle": "和我聊聊",
     "ctaText": "无论是选题建议、数据纠错，还是单纯想聊聊科技与旅行，都欢迎来信。",
-    "tags": ["AI 算力", "华为产业链", "国产芯片", "宏观经济", "旅行摄影"],
-    "contact": { "email": "hello@example.com", "emailLabel": "联系我", "socialLabel": "公众号", "socialHref": "#" }
+    "tags": [
+      "AI 算力",
+      "华为产业链",
+      "国产芯片",
+      "宏观经济",
+      "旅行摄影"
+    ],
+    "contact": {
+      "email": "hello@example.com",
+      "emailLabel": "联系我",
+      "socialLabel": "公众号",
+      "socialHref": "#"
+    }
   }
 }
